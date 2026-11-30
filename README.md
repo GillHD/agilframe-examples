@@ -1,10 +1,12 @@
 # AgilFrame Examples
 
-**Русский** · [English](README.en.md)
+**Русский** · [English](docs/en/README.md)
 
 Минимальный веб-пример встраивания звонка AgilFrame через iframe. Вы можете запустить его локально и проверить интеграцию со своим экземпляром Core.
 
 [Общий проект](https://github.com/GillHD/agilframe) · [AgilFrame Core](https://github.com/GillHD/agilframe-core) · [Web SDK](https://github.com/GillHD/agilframe-websdk)
+
+[Каталог примеров внедрения](docs/README.md)
 
 ## Встраивание комнаты
 

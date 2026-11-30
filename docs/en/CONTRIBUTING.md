@@ -1,8 +1,8 @@
 # Contributing to AgilFrame
 
-[Русский](CONTRIBUTING.md) · **English**
+[Русский](../../CONTRIBUTING.md) · **English**
 
-See the [README](README.en.md) for setup and test commands. Use the [issue forms](https://github.com/GillHD/agilframe-examples/issues/new/choose) for bug reports and feature requests. Report suspected vulnerabilities [privately](SECURITY.en.md).
+See the [README](README.md) for setup and test commands. Use the [issue forms](https://github.com/GillHD/agilframe-examples/issues/new/choose) for bug reports and feature requests. Report suspected vulnerabilities [privately](SECURITY.md).
 
 ## Issues
 
@@ -29,4 +29,4 @@ Disclose substantial AI-assisted additions or rewrites in the pull request. Iden
 - Explain why the change is needed, what users will see, and how you tested it. Use `Fixes #123` when the pull request fully resolves an issue. Mark work in progress as a draft.
 - Discuss changes to authorization, data schemas, public APIs, or licensing with a maintainer first. Describe compatibility, upgrade and rollback steps, and limitations.
 - Reviewers check the stated behavior, access boundaries, backward compatibility, and tests. Resolve blocking feedback and pass the applicable CI checks before merging. Automated comments alone do not establish that a human review took place.
-- Submit changes you have the right to contribute. See the [license](LICENSE) and [third-party notices](NOTICE). A maintainer verifies the necessary rights before commercial relicensing of external contributions.
+- Submit changes you have the right to contribute. See the [license](../../LICENSE) and [third-party notices](../../NOTICE). A maintainer verifies the necessary rights before commercial relicensing of external contributions.
